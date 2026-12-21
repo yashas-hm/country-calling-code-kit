@@ -82,9 +82,7 @@ class _DemoState extends State<Demo> {
                   country = await showCountryPickerModalSheet(context: context);
                   setState(() {});
                 },
-                child: Text(
-                  'Select Country using bottom sheet',
-                ),
+                child: Text('Select Country using bottom sheet'),
               ),
               MaterialButton(
                 color: Colors.greenAccent,
@@ -92,9 +90,7 @@ class _DemoState extends State<Demo> {
                   country = await showCountryPickerDialog(context: context);
                   setState(() {});
                 },
-                child: Text(
-                  'Select Country using dialog',
-                ),
+                child: Text('Select Country using dialog'),
               ),
             ],
           ),
